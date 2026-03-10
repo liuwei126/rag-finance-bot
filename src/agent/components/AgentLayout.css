@@ -1,0 +1,313 @@
+.agent-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #1f2937 0, #020617 45%, #000 100%);
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.agent-sidebar {
+  border-right: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 1.75rem 1.5rem;
+  background: radial-gradient(circle at top, rgba(56, 189, 248, 0.12), transparent 55%);
+  backdrop-filter: blur(12px);
+}
+
+.agent-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  margin: 0 0 0.4rem;
+}
+
+.agent-subtitle {
+  margin: 0 0 1.5rem;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.agent-section {
+  margin-bottom: 1.75rem;
+}
+
+.agent-section-title {
+  margin: 0 0 0.9rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+}
+
+.agent-query {
+  border-radius: 0.9rem;
+  padding: 0.9rem 1rem;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.75);
+}
+
+.agent-query-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #e5e7eb;
+  background: radial-gradient(circle, #22c55e, #16a34a);
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.55rem;
+}
+
+.agent-query p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #e5e7eb;
+}
+
+.agent-tool-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.agent-tool-item {
+  border-radius: 0.8rem;
+  padding: 0.7rem 0.75rem;
+  background: rgba(15, 23, 42, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  transition: border-color 160ms ease, background 160ms ease, transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.agent-tool-item--active {
+  border-color: rgba(56, 189, 248, 0.8);
+  background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), rgba(15, 23, 42, 0.9));
+  box-shadow: 0 16px 35px rgba(8, 47, 73, 0.7);
+  transform: translateY(-1px);
+}
+
+.agent-tool-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.3rem;
+}
+
+.agent-tool-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.agent-tool-type {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #a5b4fc;
+}
+
+.agent-tool-desc {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #9ca3af;
+}
+
+.agent-main {
+  padding: 1.75rem 2rem;
+  overflow: auto;
+}
+
+.agent-planner-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.agent-planner-step {
+  border-radius: 0.9rem;
+  background: radial-gradient(circle at top left, rgba(79, 70, 229, 0.15), rgba(15, 23, 42, 0.9));
+  border: 1px solid rgba(129, 140, 248, 0.5);
+  padding: 0.9rem 1rem;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.9);
+}
+
+.agent-planner-step-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+
+.agent-planner-step-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.agent-planner-step-detail {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #d1d5db;
+}
+
+.agent-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.15rem 0.7rem;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.agent-badge--pending {
+  background: rgba(148, 163, 184, 0.2);
+  color: #e5e7eb;
+}
+
+.agent-badge--running {
+  background: rgba(59, 130, 246, 0.25);
+  color: #bfdbfe;
+}
+
+.agent-badge--done {
+  background: rgba(16, 185, 129, 0.25);
+  color: #bbf7d0;
+}
+
+.agent-badge--error {
+  background: rgba(248, 113, 113, 0.25);
+  color: #fecaca;
+}
+
+.agent-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.2fr);
+  gap: 1.2rem;
+}
+
+.agent-card {
+  border-radius: 1rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: radial-gradient(circle at top, rgba(30, 64, 175, 0.25), rgba(15, 23, 42, 0.95));
+  box-shadow: 0 24px 55px rgba(15, 23, 42, 0.9);
+}
+
+.agent-state-summary {
+  margin: 0 0 0.7rem;
+  font-size: 0.82rem;
+  color: #e5e7eb;
+}
+
+.agent-memory-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.agent-memory-item {
+  font-size: 0.8rem;
+  color: #cbd5f5;
+  padding-left: 0.9rem;
+  position: relative;
+}
+
+.agent-memory-item::before {
+  content: '';
+  position: absolute;
+  left: 0.25rem;
+  top: 0.55rem;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: #38bdf8;
+}
+
+.agent-log-list {
+  max-height: 340px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding-right: 0.3rem;
+}
+
+.agent-log-item {
+  border-radius: 0.75rem;
+  padding: 0.6rem 0.7rem;
+  font-size: 0.78rem;
+}
+
+.agent-log-item--user {
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.7);
+}
+
+.agent-log-item--agent {
+  background: rgba(129, 140, 248, 0.18);
+  border: 1px solid rgba(129, 140, 248, 0.9);
+}
+
+.agent-log-item--tool {
+  background: rgba(52, 211, 153, 0.16);
+  border: 1px solid rgba(52, 211, 153, 0.85);
+}
+
+.agent-log-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.agent-log-from {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #e5e7eb;
+}
+
+.agent-log-tool,
+.agent-log-step {
+  font-size: 0.68rem;
+  color: #c4b5fd;
+  opacity: 0.9;
+}
+
+.agent-log-content {
+  margin: 0;
+  color: #e5e7eb;
+}
+
+@media (max-width: 960px) {
+  .agent-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-sidebar {
+    border-right: none;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+  }
+
+  .agent-main {
+    padding: 1.4rem 1.2rem 2rem;
+  }
+
+  .agent-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
